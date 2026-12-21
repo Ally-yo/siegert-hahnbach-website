@@ -5,8 +5,8 @@ Production-ready static website for GitHub Pages and Cloudflare.
 ## Structure
 
 - `index.html` - homepage
-- `impressum.html` - legal placeholder page
-- `datenschutz.html` - privacy placeholder page
+- `impressum.html` - Impressum (legal notice)
+- `datenschutz.html` - Datenschutzerklärung (privacy policy)
 - `404.html` - GitHub Pages fallback
 - `css/style.css` - all visual styling
 - `js/script.js` - carousel, smooth scrolling, menu tabs and mobile navigation
@@ -16,11 +16,11 @@ Production-ready static website for GitHub Pages and Cloudflare.
 
 ## Deployment
 
-Upload the contents of this folder to the root of the GitHub Pages branch or repository. No build step, backend, database, framework or package install is required.
+The site is served by GitHub Pages from the `main` branch of this repository. Every push to `main` is published automatically within about a minute. No build step, backend, database, framework or package install is required.
 
 ## Cloudflare
 
-Point DNS to GitHub Pages, enable Cloudflare SSL/TLS in Full mode, and keep Cloudflare Web Analytics in automatic setup mode. The site does not set cookies and does not include Google Analytics.
+The domain's DNS points to GitHub Pages. The site sets no cookies and uses no analytics or tracking (no Google Analytics, no Cloudflare Web Analytics). If an analytics tool is ever enabled, update section 3 of `datenschutz.html` first.
 
 ## Maintenance
 
@@ -28,4 +28,4 @@ Replace images in `assets/images` with the same file names to update the slidesh
 
 ## Legal Pages
 
-`impressum.html` and `datenschutz.html` are styled placeholders and must be legally reviewed before production publication.
+`impressum.html` and `datenschutz.html` contain the final legal texts (standard wording). Keep them in sync with the business details, hosting setup and any tools added to the site.
